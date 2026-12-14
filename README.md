@@ -52,9 +52,11 @@ Gosto de resolver problemas do dia a dia com ferramentas próprias. Com apoio de
 
 ## Projetos pessoais
 
-- [**Meu Financeiro**](https://github.com/RodolfoAura/meu-financeiro): gestão financeira pessoal com contas, cartões, recorrências e indicadores.
-- [**PokéArena**](https://github.com/RodolfoAura/PokeArena): jogo web experimental com batalhas e multiplayer entre amigos.
-- [**Eldrave**](https://github.com/RodolfoAura/Eldrave): protótipos de RPG para estudar game design.
+- **Meu Financeiro**: gestão financeira pessoal com contas, cartões, recorrências e indicadores.
+- **PokéArena**: jogo web experimental com batalhas e multiplayer entre amigos.
+- **Eldrave**: protótipos de RPG para estudar game design.
+
+> Repositórios privados.
 
 ## Contato
 
