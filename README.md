@@ -2,10 +2,6 @@
 
 <img src="./assets/banner.png" width="100%" alt="Rodolfo Aura — Analista de Suporte e Infraestrutura de TI" />
 
-<br/>
-
-<a href="https://www.linkedin.com/in/rodolfoaura"><img src="https://img.shields.io/badge/LinkedIn-rodolfoaura-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<img src="https://img.shields.io/badge/Aberto_a_oportunidades-Infraestrutura_de_TI-1a4a73?style=for-the-badge" alt="Aberto a oportunidades"/>
 
 </div>
 
