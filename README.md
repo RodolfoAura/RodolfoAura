@@ -1,119 +1,67 @@
 <div align="center">
 
-<img src="./assets/cyber-banner.svg" width="100%" alt="Rodolfo Aura - Cyberpunk HUD" />
+<img src="./assets/banner.svg" width="100%" alt="Rodolfo Aura — Analista de Suporte e Infraestrutura de TI" />
 
 <br/>
 
-<img src="./assets/terminal.svg" width="94%" alt="Terminal de apresentação" />
-
-<br/><br/>
-
-<a href="https://github.com/RodolfoAura?tab=repositories"><img src="https://img.shields.io/badge/EXPLORAR_REPOSITÓRIOS-00F0FF?style=for-the-badge&logo=github&logoColor=070B12&labelColor=070B12" alt="Repositórios"/></a>
-<a href="https://github.com/RodolfoAura/meu-financeiro"><img src="https://img.shields.io/badge/MEU_FINANCEIRO-FCEE09?style=for-the-badge&logo=github&logoColor=070B12&labelColor=070B12" alt="Meu Financeiro"/></a>
-<a href="https://github.com/RodolfoAura/PokeArena"><img src="https://img.shields.io/badge/POKÉARENA-FF2A6D?style=for-the-badge&logo=github&logoColor=white&labelColor=070B12" alt="PokéArena"/></a>
+<a href="https://www.linkedin.com/in/rodolfoaura"><img src="https://img.shields.io/badge/LinkedIn-rodolfoaura-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<img src="https://img.shields.io/badge/Aberto_a_oportunidades-Infraestrutura_de_TI-1a4a73?style=for-the-badge" alt="Aberto a oportunidades"/>
 
 </div>
 
-## `// 01 — IDENTIDADE`
+## Sobre mim
 
-> **Tecnologia com propósito.** Trabalho com suporte técnico e infraestrutura, e também desenvolvo aplicações e jogos, conectando solução de problemas, interfaces e engenharia de software.
+Profissional de **infraestrutura e suporte de TI** com 4 anos de experiência em ambiente universitário multicampi. Comecei como estagiário na **UniFAJ** e, com 4 promoções em 4 anos, me tornei referência técnica de uma equipe de 11 pessoas, atendendo **4 campi, 11 laboratórios e cerca de 500 máquinas**.
 
-- **Infraestrutura:** suporte a ambientes com laboratórios e estações de trabalho, redes, Wi-Fi, switches e troubleshooting.
-- **Redes e segurança:** VLANs, UniFi, pfSense, regras de acesso e diagnóstico.
-- **Desenvolvimento:** aplicações web, integração de serviços, interfaces e automações.
-- **Game development:** sistemas de jogo, multiplayer, interfaces e prototipação.
+Cursando **Ciência da Computação** (7º semestre) · Técnico em Desenvolvimento de Sistemas pelo **SENAI**.
 
-<div align="center"><img src="./assets/cyber-divider.svg" width="100%" alt="" /></div>
+## O que eu faço
 
-## `// 02 — TECH STACK`
+- **Active Directory e GPOs**: administração do AD acadêmico e políticas dos laboratórios (restrições, padronização e scripts de logon/logoff).
+- **Servidores e virtualização**: Windows Server (arquivos e impressão) e manutenção de máquinas virtuais em VMware.
+- **Redes**: controladora UniFi com ~40 access points, switches e VLANs, firewall pfSense e cabeamento estruturado.
+- **Laboratórios**: preparação de máquinas por clonagem de imagem, gestão de softwares e licenças de rede (AutoCAD, SolidWorks).
+- **Colaboração**: administração do Google Workspace institucional.
+- **Suporte N2/N3**: responsável pelos chamados mais complexos da equipe.
+
+## Ferramentas e tecnologias
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-070B12?style=for-the-badge&logo=javascript&logoColor=FCEE09)
-![TypeScript](https://img.shields.io/badge/TypeScript-070B12?style=for-the-badge&logo=typescript&logoColor=00F0FF)
-![HTML5](https://img.shields.io/badge/HTML5-070B12?style=for-the-badge&logo=html5&logoColor=FF2A6D)
-![CSS3](https://img.shields.io/badge/CSS3-070B12?style=for-the-badge&logo=css&logoColor=00F0FF)
-![Git](https://img.shields.io/badge/Git-070B12?style=for-the-badge&logo=git&logoColor=FF2A6D)
-![GitHub](https://img.shields.io/badge/GitHub-070B12?style=for-the-badge&logo=github&logoColor=FCEE09)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-070B12?style=for-the-badge&logo=cloudflare&logoColor=FCEE09)
-![Supabase](https://img.shields.io/badge/Supabase-070B12?style=for-the-badge&logo=supabase&logoColor=00F0FF)
-![Godot](https://img.shields.io/badge/Godot-070B12?style=for-the-badge&logo=godotengine&logoColor=00F0FF)
-![Unity](https://img.shields.io/badge/Unity-070B12?style=for-the-badge&logo=unity&logoColor=FFFFFF)
-![Windows](https://img.shields.io/badge/Windows-070B12?style=for-the-badge&logo=windows&logoColor=00F0FF)
-![Linux](https://img.shields.io/badge/Linux-070B12?style=for-the-badge&logo=linux&logoColor=FCEE09)
+![Windows Server](https://img.shields.io/badge/Windows_Server-1a4a73?style=for-the-badge&logo=windows&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory-1a4a73?style=for-the-badge&logo=microsoft&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-1a4a73?style=for-the-badge&logo=vmware&logoColor=white)
+![pfSense](https://img.shields.io/badge/pfSense-1a4a73?style=for-the-badge&logo=pfsense&logoColor=white)
+![UniFi](https://img.shields.io/badge/UniFi-1a4a73?style=for-the-badge&logo=ubiquiti&logoColor=white)
+![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-1a4a73?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Google Workspace](https://img.shields.io/badge/Google_Workspace-1a4a73?style=for-the-badge&logo=google&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1a4a73?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
-<div align="center"><img src="./assets/cyber-divider.svg" width="100%" alt="" /></div>
+## Automação de processos
 
-## `// 03 — PROJETOS EM FOCO`
+Gosto de resolver problemas do dia a dia com ferramentas próprias. Com apoio de ferramentas de IA, desenvolvi:
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Projeto | O que resolveu |
+| --- | --- |
+| **Controle de Estoque e Termos de Empréstimo** | Criou o controle de estoque de TI, que não existia, e passou a gerar automaticamente o termo de empréstimo dos equipamentos. Usado no dia a dia da equipe, rodando em Ubuntu Server. |
+| **Solicitação de Eventos do Anfiteatro** | Sistema para substituir os pedidos de eventos por e-mail, com Supabase hospedado localmente e autenticação própria. |
 
-### [MEU FINANCEIRO](https://github.com/RodolfoAura/meu-financeiro)
+> Os repositórios desses sistemas são privados, porque foram feitos para uso interno da instituição.
 
-Aplicação pessoal de gestão financeira com contas, movimentações, cartões, recorrências e visualização de indicadores.
+## Projetos pessoais
 
-**Foco:** UX, organização financeira, importação de dados e experiência responsiva.
+- [**Meu Financeiro**](https://github.com/RodolfoAura/meu-financeiro): gestão financeira pessoal com contas, cartões, recorrências e indicadores.
+- [**PokéArena**](https://github.com/RodolfoAura/PokeArena): jogo web experimental com batalhas e multiplayer entre amigos.
+- [**Eldrave**](https://github.com/RodolfoAura/Eldrave): protótipos de RPG para estudar game design.
 
-</td>
-<td width="50%" valign="top">
-
-### [POKÉARENA](https://github.com/RodolfoAura/PokeArena)
-
-Jogo web experimental com jornada, batalhas e recursos multiplayer para uso privado entre amigos.
-
-**Foco:** sincronização, experiência de jogo e interfaces.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### [ELDRAVALE / ELDRAVE](https://github.com/RodolfoAura/Eldrave)
-
-Protótipos de RPG e exploração de sistemas de combate, personagens, animações e cenários.
-
-**Foco:** game design e experimentação.
-
-</td>
-<td valign="top">
-
-### [OUTROS REPOSITÓRIOS](https://github.com/RodolfoAura?tab=repositories)
-
-Projetos acadêmicos, estudos, exercícios e experimentos em desenvolvimento e infraestrutura.
-
-**Foco:** aprendizado contínuo.
-
-</td>
-</tr>
-</table>
-
-> Alguns repositórios em destaque são **privados**: os links só abrem para contas autorizadas. Esta seção apresenta os projetos sem expor código confidencial.
-
-<div align="center"><img src="./assets/cyber-divider.svg" width="100%" alt="" /></div>
-
-## `// 04 — TELEMETRIA DE DESENVOLVIMENTO`
+## Contato
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=RodolfoAura&show_icons=true&hide_border=true&bg_color=080D15&title_color=FCEE09&text_color=D8E5EF&icon_color=00F0FF&ring_color=FF2A6D" alt="Estatísticas públicas do GitHub" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodolfoAura&layout=compact&hide_border=true&bg_color=080D15&title_color=FCEE09&text_color=D8E5EF" alt="Linguagens em repositórios públicos" />
+📍 Jaguariúna/SP · Aberto a vagas presenciais na região de Campinas, híbridas ou remotas
 
-</div>
-
-<div align="center"><img src="./assets/cyber-divider.svg" width="100%" alt="" /></div>
-
-## `// 05 — ACESSO AO SISTEMA`
-
-<div align="center">
-
-**SYSTEM STATUS: ONLINE** · **LOCATION: BRASIL** · **MODE: BUILD / LEARN / IMPROVE**
-
-[![GitHub](https://img.shields.io/badge/GITHUB-RodolfoAura-00F0FF?style=for-the-badge&logo=github&logoColor=white&labelColor=070B12)](https://github.com/RodolfoAura)
-
-<sub>Inspired by futuristic interfaces and the cyberpunk aesthetic. Original custom SVG artwork.</sub>
+<a href="https://www.linkedin.com/in/rodolfoaura"><img src="https://img.shields.io/badge/Fale_comigo_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 </div>
