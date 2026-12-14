@@ -2,32 +2,38 @@
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1a2e"/>
-      <stop offset="0.55" stop-color="#12304f"/>
-      <stop offset="1" stop-color="#1a4a73"/>
+      <stop offset="0.6" stop-color="#12304f"/>
+      <stop offset="1" stop-color="#17426a"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
-    </pattern>
   </defs>
   <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
-  <g stroke="#7fc4ff" stroke-opacity="0.25" stroke-width="1.5" fill="none">
-    <path d="M880 50 L980 105 L1090 65 L1160 140"/>
-    <path d="M980 105 L1010 210 L1130 240"/>
-    <path d="M1090 65 L1130 240"/>
-    <path d="M850 180 L980 105"/>
-    <path d="M1010 210 L920 265"/>
-  </g>
-  <g fill="#7fc4ff">
-    <circle cx="880" cy="50" r="3.5" opacity=".6"/><circle cx="980" cy="105" r="5.5" opacity=".85"/>
-    <circle cx="1090" cy="65" r="4.5" opacity=".7"/><circle cx="1160" cy="140" r="3.5" opacity=".5"/>
-    <circle cx="1010" cy="210" r="4.5" opacity=".7"/><circle cx="1130" cy="240" r="3.5" opacity=".5"/>
-    <circle cx="850" cy="180" r="3" opacity=".5"/><circle cx="920" cy="265" r="3" opacity=".5"/>
-  </g>
+  <rect x="60" y="62" width="4" height="176" rx="2" fill="#7fc4ff"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="60" y="88" fill="#7fc4ff" font-size="16" font-weight="600" letter-spacing="4">INFRAESTRUTURA · REDES · SUPORTE</text>
-    <text x="60" y="150" fill="#ffffff" font-size="52" font-weight="700">Rodolfo Aura</text>
-    <text x="60" y="192" fill="#cfe3f5" font-size="24">Analista de Suporte e Infraestrutura de TI</text>
-    <text x="60" y="240" fill="#9fb8cf" font-size="17">Jaguariúna/SP · Região de Campinas</text>
+    <text x="88" y="92" fill="#7fc4ff" font-size="15" font-weight="600" letter-spacing="4">INFRAESTRUTURA · REDES · SUPORTE</text>
+    <text x="86" y="150" fill="#ffffff" font-size="50" font-weight="700">Rodolfo Aura</text>
+    <text x="88" y="190" fill="#cfe3f5" font-size="23">Analista de Suporte e Infraestrutura de TI</text>
+    <text x="88" y="232" fill="#9fb8cf" font-size="16">Jaguariúna/SP · Região de Campinas</text>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(740,62)">
+      <rect width="190" height="80" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#7fc4ff" stroke-opacity="0.35"/>
+      <text x="95" y="40" fill="#ffffff" font-size="30" font-weight="700">4 anos</text>
+      <text x="95" y="64" fill="#9fb8cf" font-size="14">de experiência</text>
+    </g>
+    <g transform="translate(950,62)">
+      <rect width="190" height="80" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#7fc4ff" stroke-opacity="0.35"/>
+      <text x="95" y="40" fill="#ffffff" font-size="30" font-weight="700">4 campi</text>
+      <text x="95" y="64" fill="#9fb8cf" font-size="14">atendidos</text>
+    </g>
+    <g transform="translate(740,158)">
+      <rect width="190" height="80" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#7fc4ff" stroke-opacity="0.35"/>
+      <text x="95" y="40" fill="#ffffff" font-size="30" font-weight="700">~500</text>
+      <text x="95" y="64" fill="#9fb8cf" font-size="14">máquinas em 11 laboratórios</text>
+    </g>
+    <g transform="translate(950,158)">
+      <rect width="190" height="80" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#7fc4ff" stroke-opacity="0.35"/>
+      <text x="95" y="40" fill="#ffffff" font-size="30" font-weight="700">~40 APs</text>
+      <text x="95" y="64" fill="#9fb8cf" font-size="14">na rede Wi-Fi UniFi</text>
+    </g>
   </g>
 </svg>
