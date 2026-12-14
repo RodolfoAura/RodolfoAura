@@ -7,33 +7,17 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
-  <rect x="60" y="62" width="4" height="176" rx="2" fill="#7fc4ff"/>
+  <rect x="60" y="52" width="4" height="196" rx="2" fill="#7fc4ff"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="88" y="92" fill="#7fc4ff" font-size="15" font-weight="600" letter-spacing="4">INFRAESTRUTURA · REDES · SUPORTE</text>
-    <text x="86" y="150" fill="#ffffff" font-size="50" font-weight="700">Rodolfo Aura</text>
-    <text x="88" y="190" fill="#cfe3f5" font-size="23">Analista de Suporte e Infraestrutura de TI</text>
-    <text x="88" y="232" fill="#9fb8cf" font-size="16">Jaguariúna/SP · Região de Campinas</text>
+    <text x="88" y="82" fill="#7fc4ff" font-size="15" font-weight="600" letter-spacing="4">INFRAESTRUTURA · REDES · SUPORTE</text>
+    <text x="86" y="140" fill="#ffffff" font-size="50" font-weight="700">Rodolfo Aura</text>
+    <text x="88" y="180" fill="#cfe3f5" font-size="23">Analista de Suporte e Infraestrutura de TI · Jaguariúna/SP</text>
   </g>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
-    <g transform="translate(740,62)">
-      <rect width="190" height="80" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#7fc4ff" stroke-opacity="0.35"/>
-      <text x="95" y="40" fill="#ffffff" font-size="30" font-weight="700">4 anos</text>
-      <text x="95" y="64" fill="#9fb8cf" font-size="14">de experiência</text>
-    </g>
-    <g transform="translate(950,62)">
-      <rect width="190" height="80" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#7fc4ff" stroke-opacity="0.35"/>
-      <text x="95" y="40" fill="#ffffff" font-size="30" font-weight="700">4 campi</text>
-      <text x="95" y="64" fill="#9fb8cf" font-size="14">atendidos</text>
-    </g>
-    <g transform="translate(740,158)">
-      <rect width="190" height="80" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#7fc4ff" stroke-opacity="0.35"/>
-      <text x="95" y="40" fill="#ffffff" font-size="30" font-weight="700">~500</text>
-      <text x="95" y="64" fill="#9fb8cf" font-size="14">máquinas em 11 laboratórios</text>
-    </g>
-    <g transform="translate(950,158)">
-      <rect width="190" height="80" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#7fc4ff" stroke-opacity="0.35"/>
-      <text x="95" y="40" fill="#ffffff" font-size="30" font-weight="700">~40 APs</text>
-      <text x="95" y="64" fill="#9fb8cf" font-size="14">na rede Wi-Fi UniFi</text>
-    </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e6f2ff" text-anchor="middle">
+    <g transform="translate(88,206)"><rect width="140" height="34" rx="17" fill="#ffffff" fill-opacity="0.04" stroke="#7fc4ff" stroke-opacity="0.55"/><text x="70" y="22">Active Directory</text></g>
+    <g transform="translate(240,206)"><rect width="142" height="34" rx="17" fill="#ffffff" fill-opacity="0.04" stroke="#7fc4ff" stroke-opacity="0.55"/><text x="71" y="22">Windows Server</text></g>
+    <g transform="translate(394,206)"><rect width="96" height="34" rx="17" fill="#ffffff" fill-opacity="0.04" stroke="#7fc4ff" stroke-opacity="0.55"/><text x="48" y="22">VMware</text></g>
+    <g transform="translate(502,206)"><rect width="96" height="34" rx="17" fill="#ffffff" fill-opacity="0.04" stroke="#7fc4ff" stroke-opacity="0.55"/><text x="48" y="22">pfSense</text></g>
+    <g transform="translate(610,206)"><rect width="80" height="34" rx="17" fill="#ffffff" fill-opacity="0.04" stroke="#7fc4ff" stroke-opacity="0.55"/><text x="40" y="22">UniFi</text></g>
   </g>
 </svg>
