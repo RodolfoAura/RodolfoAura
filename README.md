@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Rodolfo Aura — Analista de Suporte e Infraestrutura de TI" />
+<img src="./assets/banner.png" width="100%" alt="Rodolfo Aura — Analista de Suporte e Infraestrutura de TI" />
 
 <br/>
 
